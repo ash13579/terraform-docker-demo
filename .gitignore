@@ -1,0 +1,9 @@
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Ignore the directory where Terraform downloads providers
+.terraform/
+
+# Ignore crash log files
+crash.log
